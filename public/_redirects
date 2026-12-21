@@ -1,6 +1,0 @@
-# Verse Door was renamed Verse Unlock (2026-12-20). Old links keep working.
-# "!" forces the redirect even though the old pages still exist in public/verse-door/.
-/verse-door/privacy    /verse-unlock/privacy    301!
-/verse-door/privacy/   /verse-unlock/privacy    301!
-/verse-door/support    /verse-unlock/support    301!
-/verse-door/support/   /verse-unlock/support    301!
